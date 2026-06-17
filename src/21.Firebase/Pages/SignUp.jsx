@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { auth } from "../Firebase.js";
 import { Link, useNavigate } from "react-router-dom";
 import { createUserWithEmailAndPassword } from "firebase/auth";
+import "../Index.css";
 
 function SignUp() {
 const [email, setEmail] = useState("");
