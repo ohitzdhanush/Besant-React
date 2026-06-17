@@ -26,6 +26,7 @@ await signOut(auth);
 };
 
 return ( <div className="home"> <h1>Welcome To Home Page</h1>
+<h2> You Are SuccessFully Done FireBase </h2>
 
 
   <button onClick={logout}>
