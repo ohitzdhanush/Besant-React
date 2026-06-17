@@ -95,46 +95,60 @@
 // }
 
 // export default App;
-
-// import React from "react";
-// import { BrowserRouter, Routes, Route } from "react-router-dom";
-
-// import Login from "./21.Firebase/Pages/Login";
-// import SignUp from "./21.Firebase/Pages/SignUp";
-// import Home from "./21.Firebase/Pages/Home";
-// function App() {
-// return ( <BrowserRouter> <Routes>
-// <Route path="/" element={<Login />} />
-// <Route path="/signup" element={<SignUp />} />
-// <Route path="/home" element={<Home />} /> </Routes> </BrowserRouter>
-// );
-// }
+ 
 
 // export default App;
+//  import React from 'react'
+//  import Firebase from "./21.Firebase/App.jsx";
+//  const App = () => {
+//    return (
+//      <div>
+//        <Firebase/>
+//      </div>
+//    );
+//  }
+ 
+//  export default App;
 
 // import React from 'react'
-// import app from './21.Firebase/App';
+// import Controlled from './23.ControlledAndUnControlled/Controlled/Controlled';
 
 // const App = () => {
 //   return (
 //     <div>
-//       <App/>
+//       <Controlled/>
 //     </div>
 //   );
 // }
 
 // export default App;
- import React from 'react'
- import Firebase from "./21.Firebase/App.jsx";
- const App = () => {
-   return (
-     <div>
-       <Firebase/>
-     </div>
-   );
- }
- 
- export default App;
+
+// import React from 'react'
+// import UnControlled from "./23.ControlledAndUnControlled/UnControlled/UnControlled";
+
+// const App = () => {
+//   return (
+//     <div>
+//       <UnControlled/>
+//     </div>
+//   );
+// }
+
+// export default App;
+import React from 'react'
+import Suspense  from './24.SuspenseComponents/App.jsx';
+
+const App = () => {
+  return (
+    <div>
+      <Suspense />
+    </div>
+  );
+}
+
+export default App;
+
+
  
 
 
