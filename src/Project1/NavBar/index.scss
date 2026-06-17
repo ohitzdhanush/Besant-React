@@ -1,0 +1,158 @@
+$light-bg: #f4f6f9;
+$light-text: #222;
+
+$dark-bg: #0f172a;
+$dark-text: #fff;
+
+.app {
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+/* LIGHT MODE */
+.light {
+  background: $light-bg;
+  color: $light-text;
+}
+
+/* DARK MODE */
+.dark {
+  background: $dark-bg;
+  color: $dark-text;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.light .navbar {
+  background: white;
+  color: #222;
+}
+
+.dark .navbar {
+  background: #1e293b;
+  color: white;
+}
+
+/* BUTTON */
+.navbar button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.light .navbar button {
+  background: #222;
+  color: white;
+}
+
+.dark .navbar button {
+  background: white;
+  color: #222;
+}
+
+/* HERO */
+.light .hero {
+  color: #222;
+}
+
+.dark .hero {
+  color: white;
+}
+
+.light .hero button {
+  background: #222;
+  color: white;
+}
+
+.dark .hero button {
+  background: white;
+  color: #222;
+}
+
+/* CARDS */
+.light .card {
+  background: white;
+  color: #222;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dark .card {
+  background: #1e293b;
+  color: white;
+  box-shadow: 0 4px 10px rgba(255,255,255,0.1);
+}
+
+/* FOOTER */
+.light .footer {
+  background: white;
+  color: #222;
+  border-top: 1px solid #ddd;
+}
+
+.dark .footer {
+  background: #1e293b;
+  color: white;
+}
+.app,
+.navbar,
+.card,
+.footer,
+.hero {
+  transition: all 0.4s ease;
+}
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #3b82f6;
+}
+/* SKILL CARDS */
+.light .skill-card {
+  background: white;
+  color: #222;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dark .skill-card {
+  background: #1e293b;
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+/* CONTACT LINKS */
+.light .contact-container a {
+  color: #3b82f6; /* Blue */
+  font-weight: bold;
+  text-decoration: none;
+}
+.dark .contact-container a {
+  color: #22c55e; /* Green */
+  font-weight: bold;
+  text-decoration: none;
+}

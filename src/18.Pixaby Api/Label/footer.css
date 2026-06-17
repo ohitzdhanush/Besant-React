@@ -1,0 +1,20 @@
+.footer {
+    margin-top: 50px;
+    padding: 20px;
+    background: #be1313;
+    color: white;
+    text-align: center;
+}
+
+.footer p {
+    margin: 8px 0;
+}
+
+.footer a {
+    color: #4da6ff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

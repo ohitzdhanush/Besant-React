@@ -1,0 +1,28 @@
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.image-card {
+    display: flex;
+    flex-direction: column;
+    height: 500px;      /* Same height for all cards */
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.image-card__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.image-card__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px;
+}

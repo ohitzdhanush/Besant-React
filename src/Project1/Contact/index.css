@@ -1,0 +1,20 @@
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact h2 {
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.contact-container p {
+  margin: 15px 0;
+  font-size: 18px;
+}

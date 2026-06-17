@@ -1,0 +1,9 @@
+.Card{
+    height: 250px;
+    width: 200px;
+    border: 1px solid black;
+    overflow: hidden;
+}
+h1{
+    text-align: center;
+}
